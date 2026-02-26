@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Viaoda+Libre&display=swap');
+
+:root{
+    --header__color: #162028;
+    --logo-name__color: white;
+    --link__color: #425564;
+}
+
+html{
+    font-size: 62,5%;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.header{
+    background-color: var(--header__color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    height: 3rem;
+}
+
+.header__logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4rem;
+    margin: 0;
+}
+
+.header__logo-image{
+    height: 2rem;
+}
+
+.header__logo-name{
+    text-transform: capitalize;
+    color: var(--logo-name__color);
+    font-size: 2.5rem;
+    font-family: "Viaoda Libre";
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    margin-left: 2rem;
+}
+
+.navbar__list{
+    display: flex;
+    gap: 4rem;
+    margin-left: 2rem;
+}
+
+.navbar__item{
+    list-style-type: none;
+}
+
+.navbar__link{
+    text-decoration: none;
+    color: var(--link__color);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
